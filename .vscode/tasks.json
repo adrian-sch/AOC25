@@ -1,0 +1,38 @@
+{
+    "version": "2.0.0",
+    "tasks": [
+        {
+            "label": "Build",
+            "type": "shell",
+            "command": "cmake --build build --config Debug",
+            "group": "build",
+            "problemMatcher": []
+        },
+        {
+            "label": "Run Day01 (puzzle)",
+            "type": "shell",
+            "command": "cmake --build build --target run_day01 --config Debug",
+            "dependsOn": "Build",
+            "problemMatcher": []
+        },
+        {
+            "label": "Run Day01 (test)",
+            "type": "shell",
+            "command": "cmake --build build --target test_day01 --config Debug",
+            "dependsOn": "Build",
+            "problemMatcher": []
+        },
+        {
+            "label": "Run All",
+            "type": "shell",
+            "command": "cmake --build build --target run_all --config Debug",
+            "dependsOn": "Build"
+        },
+        {
+            "label": "Run All Tests",
+            "type": "shell",
+            "command": "cmake --build build --target run_tests --config Debug",
+            "dependsOn": "Build"
+        }
+    ]
+}

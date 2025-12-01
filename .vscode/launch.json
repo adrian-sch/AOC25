@@ -1,0 +1,25 @@
+{
+    "version": "0.2.0",
+    "configurations": [
+        {
+            "name": "Debug Day01 (puzzle)",
+            "type": "cppvsdbg",
+            "request": "launch",
+            "program": "${workspaceFolder}/build/day01/Debug/aoc_day01.exe",
+            "args": ["${workspaceFolder}/day01/puzzle.txt"],
+            "cwd": "${workspaceFolder}/day01",
+            "console": "integratedTerminal",
+            "preLaunchTask": "Build"
+        },
+        {
+            "name": "Debug Day01 (test)",
+            "type": "cppvsdbg",
+            "request": "launch",
+            "program": "${workspaceFolder}/build/day01/Debug/aoc_day01.exe",
+            "args": ["${workspaceFolder}/day01/test.txt"],
+            "cwd": "${workspaceFolder}/day01",
+            "console": "integratedTerminal",
+            "preLaunchTask": "Build"
+        }
+    ]
+}
