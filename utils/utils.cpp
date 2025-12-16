@@ -1,6 +1,9 @@
 #include "utils.hpp"
 #include <fstream>
 #include <iostream>
+#include <sstream>
+#include <algorithm>
+#include <cctype>
 
 namespace utils{
 
@@ -19,5 +22,20 @@ namespace utils{
 
         return lines;
     }
+
+    std::vector<std::string> split_string(const std::string& s, char delimiter) {
+        std::vector<std::string> tokens;
+        std::string token;
+        std::stringstream ss(s);
+        while (getline(ss, token, delimiter)) {
+            tokens.push_back(token);
+        }
+        return tokens;
+    }
+
+    bool is_number(const std::string& str) {
+        return !str.empty() && std::all_of(str.begin(), str.end(), ::isdigit);
+    }
+
 
 }

@@ -20,6 +20,66 @@
             "cwd": "${workspaceFolder}/day01",
             "console": "integratedTerminal",
             "preLaunchTask": "Build"
+        },
+        {
+            "name": "Debug Day02 (puzzle)",
+            "type": "cppvsdbg",
+            "request": "launch",
+            "program": "${workspaceFolder}/build/day02/Debug/aoc_day02.exe",
+            "args": ["${workspaceFolder}/day02/puzzle.txt"],
+            "cwd": "${workspaceFolder}/day02",
+            "console": "integratedTerminal",
+            "preLaunchTask": "Build"
+        },
+        {
+            "name": "Debug Day02 (test)",
+            "type": "cppvsdbg",
+            "request": "launch",
+            "program": "${workspaceFolder}/build/day02/Debug/aoc_day02.exe",
+            "args": ["${workspaceFolder}/day02/test.txt"],
+            "cwd": "${workspaceFolder}/day02",
+            "console": "integratedTerminal",
+            "preLaunchTask": "Build"
+        },
+        {
+            "name": "Debug Day03 (puzzle)",
+            "type": "cppvsdbg",
+            "request": "launch",
+            "program": "${workspaceFolder}/build/day03/Debug/aoc_day03.exe",
+            "args": ["${workspaceFolder}/day03/puzzle.txt"],
+            "cwd": "${workspaceFolder}/day03",
+            "console": "integratedTerminal",
+            "preLaunchTask": "Build"
+        },
+        {
+            "name": "Debug Day03 (test)",
+            "type": "cppvsdbg",
+            "request": "launch",
+            "program": "${workspaceFolder}/build/day03/Debug/aoc_day03.exe",
+            "args": ["${workspaceFolder}/day03/test.txt"],
+            "cwd": "${workspaceFolder}/day03",
+            "console": "integratedTerminal",
+            "preLaunchTask": "Build"
+        },
+        {
+            "name": "Debug Day04 (puzzle)",
+            "type": "cppvsdbg",
+            "request": "launch",
+            "program": "${workspaceFolder}/build/day04/Debug/aoc_day04.exe",
+            "args": ["${workspaceFolder}/day04/puzzle.txt"],
+            "cwd": "${workspaceFolder}/day04",
+            "console": "integratedTerminal",
+            "preLaunchTask": "Build"
+        },
+        {
+            "name": "Debug Day04 (test)",
+            "type": "cppvsdbg",
+            "request": "launch",
+            "program": "${workspaceFolder}/build/day04/Debug/aoc_day04.exe",
+            "args": ["${workspaceFolder}/day04/test.txt"],
+            "cwd": "${workspaceFolder}/day04",
+            "console": "integratedTerminal",
+            "preLaunchTask": "Build"
         }
     ]
 }
